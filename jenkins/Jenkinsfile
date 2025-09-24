@@ -26,5 +26,9 @@ pipeline {
                 echo 'Job Complete!'
             }
         }
+        stage('Complete New') {
+            steps {
+                echo 'The new Job is also Complete!'
+            }
     }
 }
